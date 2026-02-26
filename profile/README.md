@@ -18,7 +18,7 @@ As an institution handling proprietary high-frequency trading (HFT) architecture
 
 
 ---
-Base58 Labs: base58labs.com
-BASIS: basis.pro
-Telegram: t.me/Base58Labs
+Base58 Labs: base58labs.com<br>
+BASIS: basis.pro<br>
+Telegram: t.me/Base58Labs<br>
 Contact: info@base58labs.com
