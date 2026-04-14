@@ -20,5 +20,11 @@ As an institution handling proprietary high-frequency trading (HFT) architecture
 ---
 Base58 Labs: [base58labs.com](https://base58labs.com)<br>
 BASIS: [basis.pro](https://basis.pro)<br>
+Insights: [insights.basis.pro](https://insights.basis.pro)<br>
+Docs: [docs.basis.pro](https://docs.basis.pro)<br>
+Research: [base58labs.com](https://base58labs.com)<br>
+X (BASIS): [x.com/basis__pro](https://x.com/basis__pro)<br>
+X (Base58 Labs): [x.com/base58_labs](https://x.com/base58_labs)<br>
 Telegram: [t.me/Base58Labs](https://t.me/Base58Labs)<br>
+Support: [@basis_support_bot](https://t.me/basis_support_bot)<br>
 Contact: [info@base58labs.com](mailto:info@base58labs.com)
